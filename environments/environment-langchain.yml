@@ -1,0 +1,11 @@
+name: ds-churn-langchain
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - jupyterlab
+  - notebook
+  - pip:
+      - -r requirements-langchain.txt

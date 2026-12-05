@@ -1,0 +1,6 @@
+# Install PyTorch using the official selector for your OS / CPU / CUDA combination first.
+# Then install the NLP tools below.
+transformers>=4.45
+datasets>=3.0
+evaluate>=0.4
+accelerate>=1.0

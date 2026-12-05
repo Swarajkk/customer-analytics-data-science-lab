@@ -1,0 +1,14 @@
+name: ds-churn-pytorch-nlp
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - jupyterlab
+  - notebook
+  - pip:
+      - transformers>=4.45
+      - datasets>=3.0
+      - evaluate>=0.4
+      - accelerate>=1.0

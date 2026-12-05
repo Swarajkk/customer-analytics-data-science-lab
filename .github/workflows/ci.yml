@@ -1,0 +1,25 @@
+name: Python CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install lightweight CI dependencies
+        run: pip install -r requirements-ci.txt
+      - name: Install package in editable mode
+        run: pip install -e .
+      - name: Lint
+        run: ruff check src tests
+      - name: Test
+        run: pytest --cov=churnlab --cov-report=term-missing

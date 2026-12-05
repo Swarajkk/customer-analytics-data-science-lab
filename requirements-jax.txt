@@ -1,0 +1,3 @@
+# CPU: pip install -r requirements-jax.txt
+# NVIDIA GPU: follow the current JAX installation page for the matching CUDA extra.
+jax>=0.4

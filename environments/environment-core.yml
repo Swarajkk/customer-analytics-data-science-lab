@@ -1,0 +1,29 @@
+name: ds-churn-core
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - ipykernel
+  - jupyterlab
+  - notebook
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.11
+  - scikit-learn>=1.4
+  - polars>=1.0
+  - pyarrow
+  - matplotlib>=3.8
+  - seaborn>=0.13
+  - joblib
+  - requests
+  - py-xgboost
+  - lightgbm
+  - catboost
+  - optuna
+  - fastapi
+  - uvicorn
+  - pydantic>=2.6
+  - pytest
+  - pytest-cov
+  - ruff
