@@ -1,0 +1,17 @@
+{
+  "notebooks": [
+    "00_anaconda_navigator_setup.ipynb",
+    "01_pandas_polars_data_ingestion.ipynb",
+    "02_eda_scipy_statistics.ipynb",
+    "03_sklearn_preprocessing_baseline.ipynb",
+    "04_boosting_xgb_lightgbm_catboost.ipynb",
+    "05_optuna_hyperparameter_optimization.ipynb",
+    "06_tensorflow_keras_mlp.ipynb",
+    "07_pytorch_mlp.ipynb",
+    "08_jax_mlp_and_autodiff.ipynb",
+    "09_huggingface_transformers_emotion.ipynb",
+    "10_langchain_local_rag_assistant.ipynb",
+    "11_interpretability_calibration_fairness.ipynb",
+    "12_fastapi_inference_and_model_card.ipynb"
+  ]
+}
